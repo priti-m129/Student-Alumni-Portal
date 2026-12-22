@@ -1,4 +1,4 @@
-<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/726c4f2c-6f02-418b-b205-ea7c964157f4" /># Student Alumni Portal 🎓
+# Student Alumni Portal 🎓
 
 A full-stack web application designed to connect students and alumni through networking, knowledge sharing, career guidance, and professional experiences.
 
