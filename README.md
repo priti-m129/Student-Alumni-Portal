@@ -155,6 +155,11 @@ GitHub: [@priti-m129](https://github.com/priti-m129)
 Repository: [Student-Alumni-Portal](https://github.com/priti-m129/Student-Alumni-Portal)
 
 ---
+# Code0 Usage Experience: I have used Code0 to support full-stack development and improve my coding workflow. My experience includes:
+1. Project Development: Creating and modifying frontend components and application features.
+2. Debugging: Identifying and fixing errors in code, resolving runtime issues, and improving functionality.
+3. API Integration: Working with REST APIs and connecting frontend components with backend services.
+4. Database Integration: Working with MongoDB and MySQL for storing, retrieving, and managing application data.
+5. Code Optimization: Improving code readability, reusability, structure, and maintainability.
 
 ⭐ If you find this project useful, feel free to explore the source code and share suggestions for improvement.
-
